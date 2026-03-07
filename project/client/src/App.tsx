@@ -1,29 +1,22 @@
 import React from 'react'
+import Button from './components/Button';
+
 const App = () => {
-  //For javascript console log
-  console.log('App component rendered') // This log statement helps to track when the App component is rendered in the console.
-  type User = {
-    username: string,
-    password: number
-    age?: number // The age property is optional, as indicated by the '?' symbol.
-  }
-
-  let user1: { username:string, password:number, age?: number } = { username: 'soyab', password: 123456, age: 25} // This is an object that adheres to the User type, with an optional age property included.
-  let user2: { username:string, password:number, age?: number } = { username: 'neha', password: 123456} 
-  let user3: { username:string, password:number, age?: number } = { username: 'somnath', password: 123456, age: 30}
-
-
   return (
-    //For html part
+    //For React Components rendering
+   
     <>
-      <h1>Welcome to MERN App</h1>
-      <h2>hello, username: {user1.username}<br /> password: {user1.password} <br /> age: {user1.age}</h2>
+      {/*<MyButton />  self closing component 
+      <Button />
+      <Button></Button> {/* This is a standard way to use a React component, where you can include children elements if needed. 
+      <Card /> */}
 
-      <h2>hello, username: {user2.username}</h2>
-      <h3> password: {user2.password}</h3>
-      <h3> age: {user2.age ? user2.age : 'Not specified'}</h3>
 
-      <h2>hello, username: {user3.username}<br /> password: {user3.password} <br /> age: {user3.age}</h2>
+      <Button label={'Register'} bgCol={"red"}></Button>{/* This is how you can use the Button component with a label prop. The label prop is passed to the Button component, which will render it inside the button element. */}
+      <Button label={'Login'} bgCol={"blue"}></Button>
+      <Button label={'Contact Me'} bgCol={"green"}></Button>
+
+      
       
     </>/* This is a React Fragment, which allows you to group multiple elements without adding extra nodes to the DOM. */
   )
